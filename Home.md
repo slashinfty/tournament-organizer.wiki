@@ -10,4 +10,4 @@ import TournamentOrganizer from 'tournament-organizer';
 const manager = new TournamentOrganizer();
 ```
 
-The documentation contains all methods and properties you have access to.
+The documentation contains all methods and properties you have access to. The sidebar to the right will take you to each class.
