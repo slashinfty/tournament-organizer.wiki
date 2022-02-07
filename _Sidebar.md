@@ -4,7 +4,7 @@
 
 ### Classes & Modules
 
-- [Manager](../wiki/Manager.Manager)
-- [Match](../wiki/Match.Match)
-- [Player](../wiki/Player.Player)
+- [Manager](../wiki/Manager)
+- [Match](../wiki/Match)
+- [Player](../wiki/Player)
 - [Tournament](../wiki/Tournament)
