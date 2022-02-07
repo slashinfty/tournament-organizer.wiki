@@ -2,7 +2,7 @@
 
 [Tournament](../wiki/Tournament).Structure
 
-Defines the properties that could be included in a tournament. Primarily used for loading tournaments and using tiebreakers. All definitions are found in class extensions.
+Defines the properties that could be included in a tournament. Primarily used for loading tournaments and using tiebreakers. All definitions are found in [Tournament classes](../wiki/Tournament#classes).
 
 ## Implemented by
 
@@ -113,7 +113,7 @@ ___
 
 ### matches
 
-• **matches**: [`Match`](../wiki/Match.Match)[]
+• **matches**: [`Match`](../wiki/Match)[]
 
 #### Defined in
 
@@ -143,7 +143,7 @@ ___
 
 ### players
 
-• **players**: [`Player`](../wiki/Player.Player)[]
+• **players**: [`Player`](../wiki/Player)[]
 
 #### Defined in
 

@@ -1,26 +1,24 @@
 # Class: Match
 
-[Match](../wiki/Match).Match
-
 Class representing a match.
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/Match.Match#constructor)
+- [constructor](../wiki/Match#constructor)
 
 ### Properties
 
-- [active](../wiki/Match.Match#active)
-- [id](../wiki/Match.Match#id)
-- [losersPath](../wiki/Match.Match#loserspath)
-- [match](../wiki/Match.Match#match)
-- [playerOne](../wiki/Match.Match#playerone)
-- [playerTwo](../wiki/Match.Match#playertwo)
-- [result](../wiki/Match.Match#result)
-- [round](../wiki/Match.Match#round)
-- [winnersPath](../wiki/Match.Match#winnerspath)
+- [active](../wiki/Match#active)
+- [id](../wiki/Match#id)
+- [losersPath](../wiki/Match#loserspath)
+- [match](../wiki/Match#match)
+- [playerOne](../wiki/Match#playerone)
+- [playerTwo](../wiki/Match#playertwo)
+- [result](../wiki/Match#result)
+- [round](../wiki/Match#round)
+- [winnersPath](../wiki/Match#winnerspath)
 
 ## Constructors
 

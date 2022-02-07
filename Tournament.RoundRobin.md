@@ -205,7 +205,7 @@ ___
 
 ### matches
 
-• **matches**: [`Match`](../wiki/Match.Match)[]
+• **matches**: [`Match`](../wiki/Match)[]
 
 Array of all matches in the tournament.
 
@@ -259,7 +259,7 @@ ___
 
 ### players
 
-• **players**: [`Player`](../wiki/Player.Player)[]
+• **players**: [`Player`](../wiki/Player)[]
 
 Array of all players in the tournament.
 
@@ -391,7 +391,7 @@ Tiebreakers that will be used for the tournament in order of precedence.
 
 ### addPlayer
 
-▸ **addPlayer**(`opt`): [`Player`](../wiki/Player.Player)
+▸ **addPlayer**(`opt`): [`Player`](../wiki/Player)
 
 Create a new player and add them to the tournament.
 
@@ -406,7 +406,7 @@ Create a new player and add them to the tournament.
 
 #### Returns
 
-[`Player`](../wiki/Player.Player)
+[`Player`](../wiki/Player)
 
 The newly created player.
 
@@ -456,7 +456,7 @@ ___
 
 ### removePlayer
 
-▸ **removePlayer**(`id`): [`Player`](../wiki/Player.Player)
+▸ **removePlayer**(`id`): [`Player`](../wiki/Player)
 
 Remove a player from the tournament.
 
@@ -468,7 +468,7 @@ Remove a player from the tournament.
 
 #### Returns
 
-[`Player`](../wiki/Player.Player)
+[`Player`](../wiki/Player)
 
 The player that was removed.
 
@@ -504,7 +504,7 @@ ___
 
 ### standings
 
-▸ **standings**(`active?`): [`Player`](../wiki/Player.Player)[]
+▸ **standings**(`active?`): [`Player`](../wiki/Player)[]
 
 Get the current standings of the tournament.
 
@@ -516,7 +516,7 @@ Get the current standings of the tournament.
 
 #### Returns
 
-[`Player`](../wiki/Player.Player)[]
+[`Player`](../wiki/Player)[]
 
 Sorted array of players
 

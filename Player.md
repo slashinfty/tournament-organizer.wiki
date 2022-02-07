@@ -1,30 +1,28 @@
 # Class: Player
 
-[Player](../wiki/Player).Player
-
 Class representing a player.
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/Player.Player#constructor)
+- [constructor](../wiki/Player#constructor)
 
 ### Properties
 
-- [active](../wiki/Player.Player#active)
-- [alias](../wiki/Player.Player#alias)
-- [bsn](../wiki/Player.Player#bsn)
-- [gameCount](../wiki/Player.Player#gamecount)
-- [gamePoints](../wiki/Player.Player#gamepoints)
-- [id](../wiki/Player.Player#id)
-- [initialByes](../wiki/Player.Player#initialbyes)
-- [matchCount](../wiki/Player.Player#matchcount)
-- [matchPoints](../wiki/Player.Player#matchpoints)
-- [pairingBye](../wiki/Player.Player#pairingbye)
-- [results](../wiki/Player.Player#results)
-- [seed](../wiki/Player.Player#seed)
-- [tiebreakers](../wiki/Player.Player#tiebreakers)
+- [active](../wiki/Player#active)
+- [alias](../wiki/Player#alias)
+- [bsn](../wiki/Player#bsn)
+- [gameCount](../wiki/Player#gamecount)
+- [gamePoints](../wiki/Player#gamepoints)
+- [id](../wiki/Player#id)
+- [initialByes](../wiki/Player#initialbyes)
+- [matchCount](../wiki/Player#matchcount)
+- [matchPoints](../wiki/Player#matchpoints)
+- [pairingBye](../wiki/Player#pairingbye)
+- [results](../wiki/Player#results)
+- [seed](../wiki/Player#seed)
+- [tiebreakers](../wiki/Player#tiebreakers)
 
 ## Constructors
 

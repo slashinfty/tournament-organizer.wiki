@@ -1,24 +1,22 @@
 # Class: Manager
 
-[Manager](../wiki/Manager).Manager
-
 Class representing an event manager.
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/Manager.Manager#constructor)
+- [constructor](../wiki/Manager#constructor)
 
 ### Properties
 
-- [tournaments](../wiki/Manager.Manager#tournaments)
+- [tournaments](../wiki/Manager#tournaments)
 
 ### Methods
 
-- [deleteTournament](../wiki/Manager.Manager#deletetournament)
-- [loadTournament](../wiki/Manager.Manager#loadtournament)
-- [newTournament](../wiki/Manager.Manager#newtournament)
+- [deleteTournament](../wiki/Manager#deletetournament)
+- [loadTournament](../wiki/Manager#loadtournament)
+- [newTournament](../wiki/Manager#newtournament)
 
 ## Constructors
 

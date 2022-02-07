@@ -142,7 +142,7 @@ ___
 
 ### matches
 
-• **matches**: [`Match`](../wiki/Match.Match)[]
+• **matches**: [`Match`](../wiki/Match)[]
 
 Array of all matches in the tournament.
 
@@ -196,7 +196,7 @@ ___
 
 ### players
 
-• **players**: [`Player`](../wiki/Player.Player)[]
+• **players**: [`Player`](../wiki/Player)[]
 
 Array of all players in the tournament.
 
@@ -300,7 +300,7 @@ The current status of the tournament.
 
 ### standings
 
-▸ **standings**(`active?`): [`Player`](../wiki/Player.Player)[]
+▸ **standings**(`active?`): [`Player`](../wiki/Player)[]
 
 Get the current standings of the tournament.
 
@@ -312,7 +312,7 @@ Get the current standings of the tournament.
 
 #### Returns
 
-[`Player`](../wiki/Player.Player)[]
+[`Player`](../wiki/Player)[]
 
 Sorted array of players
 
