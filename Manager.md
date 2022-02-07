@@ -94,7 +94,7 @@ ___
 
 ▸ **newTournament**(`opt?`): [`Elimination`](../wiki/Tournament.Elimination) \| [`Swiss`](../wiki/Tournament.Swiss) \| [`RoundRobin`](../wiki/Tournament.RoundRobin)
 
-Create a new tournament.
+Create a new tournament. For all possible options, see the appropriate [Tournament class](../wiki/Tournament#classes).
 
 #### Parameters
 
