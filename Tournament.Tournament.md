@@ -66,7 +66,7 @@ Class representing a tournament. All tournaments that are created will be a subc
 
 #### Defined in
 
-[Tournament.ts:131](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L131)
+[Tournament.ts:131](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L131)
 
 ## Properties
 
@@ -84,7 +84,7 @@ If there is a third place consolation match. Only used in elimination formats/pl
 
 #### Defined in
 
-[Tournament.ts:87](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L87)
+[Tournament.ts:87](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L87)
 
 ___
 
@@ -102,7 +102,7 @@ Current round of the tournament.
 
 #### Defined in
 
-[Tournament.ts:111](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L111)
+[Tournament.ts:111](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L111)
 
 ___
 
@@ -120,7 +120,7 @@ Format for the first stage of the tournament.
 
 #### Defined in
 
-[Tournament.ts:75](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L75)
+[Tournament.ts:75](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L75)
 
 ___
 
@@ -136,7 +136,7 @@ Unique ID of the tournament.
 
 #### Defined in
 
-[Tournament.ts:63](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L63)
+[Tournament.ts:63](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L63)
 
 ___
 
@@ -154,7 +154,7 @@ Array of all matches in the tournament.
 
 #### Defined in
 
-[Tournament.ts:126](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L126)
+[Tournament.ts:126](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L126)
 
 ___
 
@@ -172,7 +172,7 @@ Name of the tournament.
 
 #### Defined in
 
-[Tournament.ts:69](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L69)
+[Tournament.ts:69](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L69)
 
 ___
 
@@ -190,7 +190,7 @@ Maximum number of players allowed to register for the tournament. If equal to 0,
 
 #### Defined in
 
-[Tournament.ts:93](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L93)
+[Tournament.ts:93](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L93)
 
 ___
 
@@ -208,7 +208,7 @@ Array of all players in the tournament.
 
 #### Defined in
 
-[Tournament.ts:120](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L120)
+[Tournament.ts:120](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L120)
 
 ___
 
@@ -226,7 +226,7 @@ Number of points assigned to a drawn match.
 
 #### Defined in
 
-[Tournament.ts:105](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L105)
+[Tournament.ts:105](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L105)
 
 ___
 
@@ -244,7 +244,7 @@ Number of points assigned to a match win.
 
 #### Defined in
 
-[Tournament.ts:99](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L99)
+[Tournament.ts:99](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L99)
 
 ___
 
@@ -262,7 +262,7 @@ If players are sorted by a seed value, and the direction in which to sort them.
 
 #### Defined in
 
-[Tournament.ts:81](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L81)
+[Tournament.ts:81](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L81)
 
 ___
 
@@ -278,7 +278,7 @@ Creation date and time of the tournament.
 
 #### Defined in
 
-[Tournament.ts:114](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L114)
+[Tournament.ts:114](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L114)
 
 ___
 
@@ -294,7 +294,7 @@ The current status of the tournament.
 
 #### Defined in
 
-[Tournament.ts:129](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L129)
+[Tournament.ts:129](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L129)
 
 ## Methods
 
@@ -318,4 +318,4 @@ Sorted array of players
 
 #### Defined in
 
-[Tournament.ts:171](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Tournament.ts#L171)
+[Tournament.ts:171](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Tournament.ts#L171)

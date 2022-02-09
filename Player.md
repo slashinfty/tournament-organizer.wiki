@@ -19,6 +19,7 @@ Class representing a player.
 - [initialByes](../wiki/Player#initialbyes)
 - [matchCount](../wiki/Player#matchcount)
 - [matchPoints](../wiki/Player#matchpoints)
+- [pairUpDown](../wiki/Player#pairupdown)
 - [pairingBye](../wiki/Player#pairingbye)
 - [results](../wiki/Player#results)
 - [seed](../wiki/Player#seed)
@@ -165,6 +166,20 @@ Number of match points.
 #### Defined in
 
 [Player.ts:38](https://github.com/slashinfty/tournament-organizer/blob/629a099/src/Player.ts#L38)
+
+___
+
+### pairUpDown
+
+• **pairUpDown**: `boolean`
+
+If the player has been paired up/down in a Swiss tournament.
+
+**`default`** false
+
+#### Defined in
+
+[Player.ts:32](https://github.com/slashinfty/tournament-organizer/blob/486b7d4/src/Player.ts#L32)
 
 ___
 
