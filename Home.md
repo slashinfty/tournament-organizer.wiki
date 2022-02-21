@@ -3,7 +3,11 @@
 When you import the package, you will be importing the [`Manager`](../wiki/Manager) class (it is the default export, so you may name it as you'd like). These two lines are mandatory to start using the package:
 
 ```js
-const TournamentOrganizer = require('tournament-organizer');
+import TournamentOrganizer from 'tournament-organizer';
+/*
+Or, alternatively:
+const TournamentOrganizer = require('tournament-organizer').default;
+*/
 
 const manager = new TournamentOrganizer();
 ```
