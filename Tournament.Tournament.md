@@ -56,7 +56,7 @@ Class representing a tournament. All tournaments that are created will be a subc
 | :------ | :------ |
 | `opt` | `Object` |
 | `opt.consolation?` | `boolean` |
-| `opt.format` | ``"single elimination"`` \| ``"double elimination"`` \| ``"swiss"`` \| ``"round robin"`` \| ``"double round robin"`` |
+| `opt.format` | ``"elimination"`` \| ``"swiss"`` \| ``"round robin"`` |
 | `opt.id` | `string` |
 | `opt.name` | `string` |
 | `opt.playerLimit?` | `number` |
@@ -108,7 +108,7 @@ ___
 
 ### format
 
-• **format**: ``"single elimination"`` \| ``"double elimination"`` \| ``"swiss"`` \| ``"round robin"`` \| ``"double round robin"``
+• **format**: ``"elimination"`` \| ``"swiss"`` \| ``"round robin"`` 
 
 Format for the first stage of the tournament.
 

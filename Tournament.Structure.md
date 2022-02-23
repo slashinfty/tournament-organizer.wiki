@@ -93,7 +93,7 @@ ___
 
 ### format
 
-• **format**: ``"single elimination"`` \| ``"double elimination"`` \| ``"swiss"`` \| ``"round robin"`` \| ``"double round robin"``
+• **format**: ``"elimination"`` \| ``"swiss"`` \| ``"round robin"``
 
 #### Defined in
 
